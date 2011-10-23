@@ -21,7 +21,7 @@ A more exhaustive check will ensure that the package can be used by an applicati
     $ cd passport-twitter-test
     $ cp -R ../passport-twitter/examples/signin signin
     $ cd login
-    $ npm install ../../junction-twitter
+    $ npm install ../../passport-twitter
     $ npm install
     $ node app.js
 
