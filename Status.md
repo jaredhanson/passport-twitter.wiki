@@ -11,4 +11,4 @@
 #### Quality
 
 > [![Code Climate](https://img.shields.io/codeclimate/maintainability/jaredhanson/passport-twitter.svg?label=Code%20Climate)](https://codeclimate.com/github/jaredhanson/passport-twitter)  
-> [![LGTM](https://img.shields.io/lgtm/grade/javascript/g/jaredhanson/passport-twitter.svg?label=Code%20Climate)](https://lgtm.com/projects/g/jaredhanson/passport-twitter/)
+> [![LGTM](https://img.shields.io/lgtm/grade/javascript/g/jaredhanson/passport-twitter.svg?label=LGTM)](https://lgtm.com/projects/g/jaredhanson/passport-twitter/)
