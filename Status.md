@@ -1,4 +1,8 @@
 
+> Build
+
+[![Travis CI](https://img.shields.io/travis/jaredhanson/passport-twitter.svg)](https://travis-ci.org/jaredhanson/passport-twitter?label=Travis%20CI&logo=travis)
+
 
 > Coverage
 
