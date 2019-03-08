@@ -4,10 +4,10 @@
 > [![Travis CI](https://img.shields.io/travis/jaredhanson/passport-twitter.svg?label=Travis%20CI&logo=travis)](https://travis-ci.org/jaredhanson/passport-twitter)
 
 
-> Coverage
+#### Coverage
 
-[![Coveralls](https://img.shields.io/coveralls/jaredhanson/passport-twitter.svg?label=Coveralls)](https://coveralls.io/r/jaredhanson/passport-twitter)
+> [![Coveralls](https://img.shields.io/coveralls/jaredhanson/passport-twitter.svg?label=Coveralls)](https://coveralls.io/r/jaredhanson/passport-twitter)
 
-> Quality
+#### Quality
 
 [![Quality](https://img.shields.io/codeclimate/github/jaredhanson/passport-twitter.svg?label=Code%20Climate)](https://codeclimate.com/github/jaredhanson/passport-twitter)
