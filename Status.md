@@ -12,3 +12,8 @@
 
 > [![Code Climate](https://img.shields.io/codeclimate/maintainability/jaredhanson/passport-twitter.svg?label=Code%20Climate)](https://codeclimate.com/github/jaredhanson/passport-twitter)  
 > [![LGTM](https://img.shields.io/lgtm/grade/javascript/g/jaredhanson/passport-twitter.svg?label=LGTM)](https://lgtm.com/projects/g/jaredhanson/passport-twitter/)
+
+#### Dependencies
+
+> [![dependencies](https://img.shields.io/david/jaredhanson/passport-twitter.svg)](https://david-dm.org/jaredhanson/passport-twitter?label=dependencies)  
+> [![devDependencies](https://img.shields.io/david/dev/jaredhanson/passport-twitter.svg)](https://david-dm.org/jaredhanson/passport-twitter?label=devDependencies?type=dev)
