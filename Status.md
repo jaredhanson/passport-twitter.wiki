@@ -15,5 +15,5 @@
 
 #### Dependencies
 
-> [![dependencies](https://img.shields.io/david/jaredhanson/passport-twitter.svg)](https://david-dm.org/jaredhanson/passport-twitter?label=dependencies)  
-> [![devDependencies](https://img.shields.io/david/dev/jaredhanson/passport-twitter.svg)](https://david-dm.org/jaredhanson/passport-twitter?label=devDependencies?type=dev)
+> [![dependencies](https://img.shields.io/david/jaredhanson/passport-twitter.svg?label=dependencies)](https://david-dm.org/jaredhanson/passport-twitter)  
+> [![devDependencies](https://img.shields.io/david/dev/jaredhanson/passport-twitter.svg?label=devDependencies)](https://david-dm.org/jaredhanson/passport-twitter?type=dev)
