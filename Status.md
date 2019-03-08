@@ -7,3 +7,7 @@
 > Coverage
 
 [![Coveralls](https://img.shields.io/coveralls/jaredhanson/passport-twitter.svg?label=Coveralls)](https://coveralls.io/r/jaredhanson/passport-twitter)
+
+> Quality
+
+[![Quality](https://img.shields.io/codeclimate/github/jaredhanson/passport-twitter.svg?label=Code%20Climate)](https://codeclimate.com/github/jaredhanson/passport-twitter)
