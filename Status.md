@@ -10,4 +10,4 @@
 
 #### Quality
 
-> [![Quality](https://img.shields.io/codeclimate/maintainability/jaredhanson/passport-twitter.svg?label=Code%20Climate)](https://codeclimate.com/github/jaredhanson/passport-twitter)
+> [![Code Climate](https://img.shields.io/codeclimate/maintainability/jaredhanson/passport-twitter.svg?label=Code%20Climate)](https://codeclimate.com/github/jaredhanson/passport-twitter)
