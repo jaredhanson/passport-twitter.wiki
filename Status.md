@@ -1,4 +1,3 @@
-
 #### Build
 
 > [![Travis CI](https://img.shields.io/travis/jaredhanson/passport-twitter.svg?logo=travis&label=Travis%20CI)](https://travis-ci.org/jaredhanson/passport-twitter)
